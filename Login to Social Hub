@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Login Hub</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") no-repeat center/cover;
+        position: relative;
+    }
+
+    body::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.55);
+        backdrop-filter: blur(6px);
+    }
+
+    .container {
+        width: 380px;
+        padding: 40px;
+        border-radius: 20px;
+        background: rgba(255,255,255,0.12);
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        text-align: center;
+        position: relative;
+        z-index: 10;
+        border: 1px solid rgba(255,255,255,0.25);
+        backdrop-filter: blur(12px);
+    }
+
+    h2 {
+        color: #fff;
+        margin-bottom: 15px;
+        font-size: 28px;
+        font-weight: 600;
+    }
+
+    p {
+        color: #eee;
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: none;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        cursor: pointer;
+        transition: 0.25s;
+        color: #fff;
+    }
+
+    .btn:hover {
+        transform: scale(1.06);
+        box-shadow: 0 8px 18px rgba(255,255,255,0.2);
+    }
+
+    .fb { background: #1877f2; }
+    .google { background: #db4437; }
+    .linkedin { background: #0077b5; }
+    .github { background: #24292e; }
+    .twitter { background: #1da1f2; }
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h2>Login to Social Hub</h2>
+    <p>Access all social media accounts from one page</p>
+
+    <button class="btn fb" onclick="window.open('https://facebook.com/login','_blank')">
+        <i class="fab fa-facebook"></i> Continue with Facebook
+    </button>
+
+    <button class="btn google" onclick="window.open('https://accounts.google.com','_blank')">
+        <i class="fab fa-google"></i> Continue with Google
+    </button>
+
+    <button class="btn linkedin" onclick="window.open('https://linkedin.com/login','_blank')">
+        <i class="fab fa-linkedin"></i> Continue with LinkedIn
+    </button>
+
+    <button class="btn github" onclick="window.open('https://github.com/login','_blank')">
+        <i class="fab fa-github"></i> Continue with GitHub
+    </button>
+
+    <button class="btn twitter" onclick="window.open('https://twitter.com/login','_blank')">
+        <i class="fab fa-twitter"></i> Continue with Twitter
+    </button>
+</div>
+</body>
+</html>
